@@ -126,7 +126,7 @@ footer { margin-top: 96px; padding: 36px 0 56px; border-top: 1px solid var(--lin
   <li><h3><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3 5.5 10.4 4.5v7.1H3zm8.3-1.1L21 3v8.6h-9.7zM3 12.5h7.4v7.1L3 18.6zm8.3 0H21V21l-9.7-1.4z"/></svg>Windows</h3><p>Windows 10 ou 11, de 64 bits.</p><a class="btn primary" data-dl="win" href="#">Descarregar para Windows</a><details><summary>Como instalar pela primeira vez</summary><ol><li>Abre o instalador descarregado.</li><li>Se aparecer “O Windows protegeu o computador”, carrega em <b>Mais informações</b> e depois em <b>Executar mesmo assim</b>.</li><li>Segue os passos do instalador.</li></ol></details></li>
   <li><h3><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.6 9.48l1.84-3.18a.38.38 0 0 0-.66-.38l-1.86 3.22a11.4 11.4 0 0 0-9.84 0L5.22 5.92a.38.38 0 1 0-.66.38L6.4 9.48A10.8 10.8 0 0 0 1 18h22a10.8 10.8 0 0 0-5.4-8.52zM7 15.25a1.25 1.25 0 1 1 0-2.5 1.25 1.25 0 0 1 0 2.5zm10 0a1.25 1.25 0 1 1 0-2.5 1.25 1.25 0 0 1 0 2.5z"/></svg>Android</h3><p>Android 7 ou mais recente. Recomendado: telemóvel dos últimos 4 anos.</p><a class="btn primary" data-dl="android" href="#">Descarregar APK</a><details><summary>Como instalar pela primeira vez</summary><ol><li>Descarrega o ficheiro no telemóvel e abre-o.</li><li>Se o Android pedir, deixa o navegador ou os Ficheiros <b>instalar apps desconhecidas</b>.</li><li>Carrega em <b>Instalar</b>. Se aparecer um aviso do Play Protect, carrega em <b>Instalar mesmo assim</b>.</li></ol></details></li>
   </ul>
-  <p class="note">Os avisos aparecem porque o jogo ainda não tem uma assinatura paga da Apple ou da Microsoft. <a href="https://github.com/didntfail/skyline-pool/releases">Todas as versões</a></p>
+  <p class="note">Os avisos aparecem porque o jogo ainda não tem uma assinatura paga da Apple ou da Microsoft. <a href="https://github.com/brokeyou/skyline-pool/releases">Todas as versões</a></p>
 </div></section>
 
 <section id="novidades"><div class="wrap"><h2>Novidades</h2>
@@ -159,7 +159,7 @@ footer { margin-top: 96px; padding: 36px 0 56px; border-top: 1px solid var(--lin
 
 <script>
 // ficheiros na última versão publicada no GitHub
-const BASE = 'https://github.com/didntfail/skyline-pool/releases/latest/download/';
+const BASE = 'https://github.com/brokeyou/skyline-pool/releases/latest/download/';
 const FILES = { mac: 'Skyline-Pool-Mac.dmg', intel: 'Skyline-Pool-Mac-Intel.dmg', win: 'Skyline-Pool-Windows.exe', android: 'Skyline-Pool-Android.apk' };
 for (const a of document.querySelectorAll('[data-dl]')) a.href = BASE + FILES[a.dataset.dl];
 // quem visita em Windows ou Android vê a sua versão primeiro
